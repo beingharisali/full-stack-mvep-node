@@ -4,8 +4,8 @@
   "description": "This is a complete Express.js backend with MongoDB connection using Mongoose.",
   "main": "index.js",
   "scripts": {
-    "start": "node app.js",
-    "dev": "nodemon app.js",
+    "start": "node init && node app.js",
+    "dev": "node init && nodemon app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -20,6 +20,7 @@
     "dotenv": "^17.2.3",
     "express": "^4.22.1",
     "express-async-errors": "^3.1.1",
+    "express-async-handler": "^1.2.0",
     "express-rate-limit": "^8.2.1",
     "helmet": "^8.1.0",
     "http-status-codes": "^2.3.0",
